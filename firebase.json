@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "flipcanva",
     "public": "public",
     "ignore": [
       "firebase.json",
